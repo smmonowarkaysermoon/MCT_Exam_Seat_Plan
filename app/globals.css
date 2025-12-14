@@ -1,0 +1,27 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif; background: #fafafa; color: #111; }
+a { color: inherit; }
+.container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+.card { background: white; border: 1px solid #e5e5e5; border-radius: 16px; padding: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.row { display: flex; gap: 12px; flex-wrap: wrap; }
+input, select, button, textarea { font: inherit; }
+input[type="text"], input[type="date"], select { padding: 10px 12px; border: 1px solid #ddd; border-radius: 10px; background: white; }
+button { padding: 10px 12px; border: 1px solid #ddd; border-radius: 10px; background: #111; color: white; cursor: pointer; }
+button.secondary { background: white; color: #111; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+small.muted { color: #666; }
+hr { border: none; border-top: 1px solid #eee; margin: 16px 0; }
+.pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 999px; border: 1px solid #e5e5e5; background: #fff; }
+.kbd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 12px; padding: 2px 6px; border: 1px solid #e5e5e5; border-bottom-width: 2px; border-radius: 6px; background: #fff; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { border: 1px solid #e5e5e5; padding: 6px 8px; vertical-align: top; }
+.table th { background: #f7f7f7; text-align: left; }
+.grid { display: grid; gap: 12px; }
+@media print {
+  body { background: white; }
+  .no-print { display: none !important; }
+  .card { box-shadow: none; }
+  .print-page { page-break-after: always; }
+  .print-page:last-child { page-break-after: auto; }
+}
